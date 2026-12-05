@@ -1,8 +1,8 @@
 class LovarchCli < Formula
   desc "AI-powered architectural project execution CLI by Lovarch"
   homepage "https://github.com/ArchPrime-official/lovarch-cli"
-  url "https://github.com/ArchPrime-official/lovarch-cli/archive/refs/tags/v0.12.3.tar.gz"
-  sha256 "6b6c725b915f0a98323a226934074e8f9073d41813e95966c021a440653fc89c"
+  url "https://github.com/ArchPrime-official/lovarch-cli/archive/refs/tags/v0.13.0.tar.gz"
+  sha256 "21df6bfab847052508eea987110f7b1fe77511770aa551121bd9004f9e98eea2"
   license "MIT"
   head "https://github.com/ArchPrime-official/lovarch-cli.git", branch: "main"
 
